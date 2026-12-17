@@ -1,41 +1,31 @@
 {
   "name": "hegel-rost",
-  "version": "1.0.4",
-  "description": "Web application to access IP-control features of the Hegel Röst",
-  "keywords": [
-    "Hegel",
-    "Röst",
-    "IP-control"
-  ],
-  "author": "Joost Berns",
-  "license": "MIT",
+  "type": "module",
+  "private": true,
   "scripts": {
-    "dev": "nuxt",
     "build": "nuxt build",
-    "start": "nuxt start",
+    "dev": "nuxt dev",
     "generate": "nuxt generate",
-    "lint:js": "eslint --ext \".js,.vue\" --ignore-path .gitignore .",
-    "lint": "yarn lint:js",
-    "lintfix": "yarn lint:js --fix"
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
   },
   "engines": {
-    "node": "14||16||18"
+    "node": "24"
   },
-  "dependencies": {
-    "axios": "1.6.2",
-    "core-js": "3.33.3",
-    "nuxt": "2.17.2",
-    "vuetify": "2.7.1",
-    "vuex-persist": "3.1.3"
-  },
+  "packageManager": "pnpm@12.29.0",
   "devDependencies": {
-    "@babel/eslint-parser": "7.23.3",
-    "@nuxt/types": "2.17.2",
-    "@nuxtjs/eslint-config": "12.0.0",
-    "@nuxtjs/eslint-module": "3.1.0",
-    "@nuxtjs/vuetify": "1.12.3",
-    "eslint": "8.54.0",
-    "eslint-plugin-nuxt": "4.0.0",
-    "eslint-plugin-vue": "9.18.1"
+    "@nuxt/eslint": "~1.17.0",
+    "@nuxt/fonts": "~1.2.2",
+    "@types/node": "~26.6.12",
+    "eslint": "~10.17.0",
+    "nuxt": "~4.7.1",
+    "nuxt-api-shield": "~2.0.0",
+    "sass-embedded": "~1.109.0",
+    "tsx": "~4.23.16",
+    "typescript": "~6.0.3",
+    "vue": "~3.5.46",
+    "vue-router": "~5.5.3",
+    "vuetify": "~4.4.0",
+    "vuetify-nuxt-module": "~1.0.0-rc.9"
   }
 }
